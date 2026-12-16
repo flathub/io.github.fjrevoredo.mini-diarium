@@ -4,7 +4,7 @@ runtime-version: '50'
 sdk: org.gnome.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
-  - org.freedesktop.Sdk.Extension.node20
+  - org.freedesktop.Sdk.Extension.node24
 command: mini-diarium
 
 finish-args:
@@ -71,7 +71,7 @@ modules:
   - name: mini-diarium
     buildsystem: simple
     build-options:
-      append-path: /usr/lib/sdk/rust-stable/bin:/usr/lib/sdk/node20/bin
+      append-path: /usr/lib/sdk/rust-stable/bin:/usr/lib/sdk/node24/bin
       env:
         CARGO_HOME: /run/build/mini-diarium/cargo
         npm_config_cache: /run/build/mini-diarium/flatpak-node/npm-cache
@@ -92,6 +92,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/fjrevoredo/mini-diarium
-        commit: 77f934c17b7057715e97b1abdd9f995ee8c04de6
+        commit: 11e66f1daf8bf6f1b0e905c959197b37cb0a79ad
       - node-sources.json
       - cargo-sources.json
