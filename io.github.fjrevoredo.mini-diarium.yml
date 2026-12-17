@@ -92,6 +92,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/fjrevoredo/mini-diarium
-        commit: 11e66f1daf8bf6f1b0e905c959197b37cb0a79ad
+        commit: 7c3b3b82bf9d2ecc5f3aa03cbc2e0c24adfad6a4
       - node-sources.json
       - cargo-sources.json
